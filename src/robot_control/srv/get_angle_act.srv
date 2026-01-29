@@ -1,0 +1,3 @@
+int32 control_hand_id
+---
+float32[6] curangle

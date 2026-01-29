@@ -1,0 +1,2026 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="JH-166">
+  <mujoco>
+    <compiler meshdir="../meshes" discardvisual="false" />
+  </mujoco>
+
+
+  <!-- [CAUTION] uncomment when convert to mujoco -->
+  <link name="world"></link>
+  <joint name="floating_base_joint" type="floating">
+    <parent link="world" />
+    <child link="base" />
+  </joint>
+
+  <link
+    name="base">
+    <inertial>
+      <origin
+        xyz="-0.043262 -7.2038E-05 -0.015774"
+        rpy="0 0 0" />
+      <mass
+        value="5.4234" />
+      <inertia
+        ixx="0.015801"
+        ixy="-2.1057E-05"
+        ixz="-9.6556E-05"
+        iyy="0.008994"
+        iyz="-1.4938E-05"
+        izz="0.016607" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/base.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/base.STL" /> -->
+        <box size="0.15 0.3 0.08" />
+      </geometry>
+    </collision>
+  </link>
+  <!-- <link name="imu_link"></link>
+  <joint
+    name="imu_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="base" />
+    <child
+      link="imu_link" />
+  </joint> -->
+  <link
+    name="legl_1">
+    <inertial>
+      <origin
+        xyz="0.065306 2.8935E-06 -0.0090362"
+        rpy="0 0 0" />
+      <mass
+        value="1.3953" />
+      <inertia
+        ixx="0.0012922"
+        ixy="2.3532E-09"
+        ixz="-1.2217E-05"
+        iyy="0.0019846"
+        iyz="1.1167E-08"
+        izz="0.0029019" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_1.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="left_hip_roll"
+    type="revolute">
+    <origin
+      xyz="-0.0619999999999999 0.109 -0.0425"
+      rpy="0 0 0" />
+    <parent
+      link="base" />
+    <child
+      link="legl_1" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.785"
+      upper="0.785"
+      effort="100"
+      velocity="13.3" />
+    <!-- 电机转子的等效转动惯量 0.07031016 -->
+  </joint>
+  <link
+    name="legl_2">
+    <inertial>
+      <origin
+        xyz="-0.0031551 0.0013634 -0.082635"
+        rpy="0 0 0" />
+      <mass
+        value="2.1841" />
+      <inertia
+        ixx="0.0022169"
+        ixy="-2.2706E-06"
+        ixz="-0.00031001"
+        iyy="0.0039269"
+        iyz="-2.8784E-05"
+        izz="0.0022459" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_2.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="left_hip_yaw"
+    type="revolute">
+    <origin
+      xyz="0.0649999999999844 0 -0.0285000000000243"
+      rpy="0 0 0" />
+    <parent
+      link="legl_1" />
+    <child
+      link="legl_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.68"
+      upper="0.68"
+      effort="60"
+      velocity="16.23" />
+    <!-- 电机转子的等效转动惯量 0.04752756 -->
+  </joint>
+  <link
+    name="legl_3">
+    <inertial>
+      <origin
+        xyz="0.011996 0.033363 -0.15465"
+        rpy="0 0 0" />
+      <mass
+        value="1.7568" />
+      <inertia
+        ixx="0.019869"
+        ixy="-7.8239E-05"
+        ixz="0.00010058"
+        iyy="0.021643"
+        iyz="-9.3178E-06"
+        izz="0.0025837" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0.03 -0.12"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/legl_3.STL" /> -->
+          <box size="0.1 0.1 0.28" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hip_pitch"
+    type="revolute">
+    <origin
+      xyz="0 -0.0284999999999992 -0.0967499999999994"
+      rpy="0 0 0" />
+    <parent
+      link="legl_2" />
+    <child
+      link="legl_3" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.64"
+      upper="0.872"
+      effort="100"
+      velocity="13.3" />
+  <!-- 电机转子的等效转动惯量 0.07031016 -->
+  </joint>
+  <link
+    name="legl_4">
+    <inertial>
+      <origin
+        xyz="0.0025637 0.02922 -0.064835"
+        rpy="0 0 0" />
+      <mass
+        value="2.7587" />
+      <inertia
+        ixx="0.012134"
+        ixy="-1.1846E-05"
+        ixz="-0.00097725"
+        iyy="0.014164"
+        iyz="-0.00041163"
+        izz="0.0026978" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0.03 -0.17"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/legl_4.STL" /> -->
+          <box size="0.1 0.1 0.28" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_knee_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.31"
+      rpy="0 0 0" />
+    <parent
+      link="legl_3" />
+    <child
+      link="legl_4" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.174"
+      upper="2"
+      effort="100"
+      velocity="13.3" />
+    <!-- 电机转子的等效转动惯量 0.07031016 -->
+  </joint>
+  <link
+    name="legl_5">
+    <inertial>
+      <origin
+        xyz="-0.0087438 0.027036 -0.035843"
+        rpy="0 0 0" />
+      <mass
+        value="1.1719" />
+      <inertia
+        ixx="0.0007682"
+        ixy="-1.4403E-07"
+        ixz="-3.2871E-05"
+        iyy="0.00077593"
+        iyz="-2.9156E-07"
+        izz="0.00043473" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_5.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="left_ankle_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0.00650000000000046 -0.31"
+      rpy="0 0 0" />
+    <parent
+      link="legl_4" />
+    <child
+      link="legl_5" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.69"
+      upper="1.43"
+      effort="50"
+      velocity="11.41" />
+    <!-- 电机转子的等效转动惯量 0.033048 -->
+  </joint>
+  <link
+    name="legl_6">
+    <inertial>
+      <origin
+        xyz="0.02662 2.3847E-07 -0.053674"
+        rpy="0 0 0" />
+      <mass
+        value="1.0638" />
+      <inertia
+        ixx="0.00068419"
+        ixy="5.8227E-09"
+        ixz="0.00020113"
+        iyy="0.0047058"
+        iyz="-1.114E-09"
+        izz="0.0047804" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legl_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_ankle_roll"
+    type="revolute">
+    <origin
+      xyz="0.0169999999999993 0.021249999999995 -0.0699999999999997"
+      rpy="0 0 0" />
+    <parent
+      link="legl_5" />
+    <child
+      link="legl_6" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.69"
+      upper="1.69"
+      effort="50"
+      velocity="11.41" />
+    <!-- 电机转子的等效转动惯量 0.033048 -->
+  </joint>
+  <link
+    name="legr_1">
+    <inertial>
+      <origin
+        xyz="0.065306 2.8935E-06 -0.0090362"
+        rpy="0 0 0" />
+      <mass
+        value="1.3953" />
+      <inertia
+        ixx="0.0012922"
+        ixy="2.3532E-09"
+        ixz="-1.2217E-05"
+        iyy="0.0019846"
+        iyz="1.1167E-08"
+        izz="0.0029019" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_1.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="right_hip_roll"
+    type="revolute">
+    <origin
+      xyz="-0.0619999999999999 -0.109 -0.0425"
+      rpy="0 0 0" />
+    <parent
+      link="base" />
+    <child
+      link="legr_1" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.785"
+      upper="0.785"
+      effort="100"
+      velocity="13.3" />
+    <!-- 电机转子的等效转动惯量 0.07031016 -->
+  </joint>
+  <link
+    name="legr_2">
+    <inertial>
+      <origin
+        xyz="-0.0031552 -0.0013635 -0.082635"
+        rpy="0 0 0" />
+      <mass
+        value="2.1841" />
+      <inertia
+        ixx="0.0022169"
+        ixy="2.2733E-06"
+        ixz="-0.00031001"
+        iyy="0.0039269"
+        iyz="2.8784E-05"
+        izz="0.0022459" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_2.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="right_hip_yaw"
+    type="revolute">
+    <origin
+      xyz="0.0649999999999916 0 -0.0285000000000085"
+      rpy="0 0 0" />
+    <parent
+      link="legr_1" />
+    <child
+      link="legr_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.68"
+      upper="0.68"
+      effort="60"
+      velocity="16.23" />
+    <!-- 电机转子的等效转动惯量 0.04752756 -->
+  </joint>
+  <link
+    name="legr_3">
+    <inertial>
+      <origin
+        xyz="0.011996 -0.033363 -0.15465"
+        rpy="0 0 0" />
+      <mass
+        value="1.7568" />
+      <inertia
+        ixx="0.019869"
+        ixy="7.8237E-05"
+        ixz="0.00010058"
+        iyy="0.021643"
+        iyz="9.3163E-06"
+        izz="0.0025837" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 -0.03 -0.12"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/legr_3.STL" /> -->
+          <box size="0.1 0.1 0.28" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hip_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0.0284999999999977 -0.0967499999999984"
+      rpy="0 0 0" />
+    <parent
+      link="legr_2" />
+    <child
+      link="legr_3" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.64"
+      upper="0.872"
+      effort="100"
+      velocity="13.3" />
+    <!-- 电机转子的等效转动惯量 0.07031016-->
+  </joint>
+  <link
+    name="legr_4">
+    <inertial>
+      <origin
+        xyz="0.0025636 -0.02922 -0.064835"
+        rpy="0 0 0" />
+      <mass
+        value="2.7587" />
+      <inertia
+        ixx="0.012134"
+        ixy="1.1845E-05"
+        ixz="-0.00097727"
+        iyy="0.014164"
+        iyz="0.00041163"
+        izz="0.0026978" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 -0.03 -0.17"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/legr_4.STL" /> -->
+          <box size="0.1 0.1 0.28" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_knee_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.31"
+      rpy="0 0 0" />
+    <parent
+      link="legr_3" />
+    <child
+      link="legr_4" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.174"
+      upper="2.0"
+      effort="100"
+      velocity="13.3" />
+    <!-- 电机转子的等效转动惯量 0.07031016 -->
+  </joint>
+  <link
+    name="legr_5">
+    <inertial>
+      <origin
+        xyz="-0.0087469 -0.027033 -0.035846"
+        rpy="0 0 0" />
+      <mass
+        value="1.1719" />
+      <inertia
+        ixx="0.00076821"
+        ixy="1.4969E-07"
+        ixz="-3.2738E-05"
+        iyy="0.0007778"
+        iyz="8.3689E-07"
+        izz="0.00043285" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_5.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="right_ankle_pitch"
+    type="revolute">
+    <origin
+      xyz="0 -0.00649999999999983 -0.309999999999997"
+      rpy="0 0 0" />
+    <parent
+      link="legr_4" />
+    <child
+      link="legr_5" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.69"
+      upper="1.43"
+      effort="50"
+      velocity="11.41" />
+    <!-- 电机转子的等效转动惯量 0.033048 -->
+  </joint>
+  <link
+    name="legr_6">
+    <inertial>
+      <origin
+        xyz="0.02662 2.3847E-07 -0.053674"
+        rpy="0 0 0" />
+      <mass
+        value="1.0638" />
+      <inertia
+        ixx="0.00068419"
+        ixy="5.7012E-09"
+        ixz="0.00020113"
+        iyy="0.0047058"
+        iyz="-1.2945E-09"
+        izz="0.0047804" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/legr_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_ankle_roll"
+    type="revolute">
+    <origin
+      xyz="0.0169999999999907 -0.0212500000000002 -0.0700000000000032"
+      rpy="0 0 0" />
+    <parent
+      link="legr_5" />
+    <child
+      link="legr_6" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.69"
+      upper="1.69"
+      effort="50"
+      velocity="11.41" />
+    <!-- 电机转子的等效转动惯量 0.033048 -->
+  </joint>
+
+  <link
+    name="trunk_1">
+    <inertial>
+      <origin
+        xyz="-0.023881 -2.684E-09 0.032298"
+        rpy="0 0 0" />
+      <mass
+        value="0.70811" />
+      <inertia
+        ixx="0.00058605"
+        ixy="-2.4925E-10"
+        ixz="0.00011047"
+        iyy="0.0009411"
+        iyz="3.7255E-10"
+        izz="0.0012669" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/trunk_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/trunk_1.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="body_joint1"
+    type="revolute">
+    <origin
+      xyz="0 0 0.049"
+      rpy="0 0 0" />
+    <parent
+      link="base" />
+    <child
+      link="trunk_1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="61"
+      velocity="4.18" />
+  </joint>
+  <link
+    name="trunk_2">
+    <inertial>
+      <origin
+        xyz="-4.1305E-08 -4.1305E-08 -1.3878E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.13874" />
+      <inertia
+        ixx="3.6172E-05"
+        ixy="2.3672E-16"
+        ixz="2.246E-11"
+        iyy="3.6172E-05"
+        iyz="-1.2344E-11"
+        izz="6.2779E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/trunk_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/trunk_2.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="body_joint2"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0665"
+      rpy="0 0 0" />
+    <parent
+      link="trunk_1" />
+    <child
+      link="trunk_2" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.436"
+      upper="0.873"
+      effort="61"
+      velocity="4.18" />
+  </joint>
+  <link
+    name="trunk_3">
+    <inertial>
+      <origin
+        xyz="-0.0053863 -4.8858E-06 0.21404"
+        rpy="0 0 0" />
+      <mass
+        value="8.1957" />
+      <inertia
+        ixx="0.01495"
+        ixy="5.5021E-05"
+        ixz="2.3714E-06"
+        iyy="0.018252"
+        iyz="-1.2921E-06"
+        izz="0.012192" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/trunk_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0.18"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/trunk_3.STL" /> -->
+          <box size="0.18 0.3 0.32" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="body_joint3"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="trunk_2" />
+    <child
+      link="trunk_3" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.436"
+      upper="0.436"
+      effort="61"
+      velocity="4.18" />
+  </joint>
+  <link
+    name="neck_1">
+    <inertial>
+      <origin
+        xyz="-3.987E-05 -0.0030467 0.015156"
+        rpy="0 0 0" />
+      <mass
+        value="0.069218" />
+      <inertia
+        ixx="6.5361E-05"
+        ixy="-5.7734E-07"
+        ixz="-1.6218E-07"
+        iyy="2.1266E-05"
+        iyz="-1.239E-05"
+        izz="5.5607E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/neck_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/neck_1.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="body_joint4"
+    type="revolute">
+    <origin
+      xyz="0 0 0.452"
+      rpy="0 0 0" />
+    <parent
+      link="trunk_3" />
+    <child
+      link="neck_1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+  <link
+    name="neck_2">
+    <inertial>
+      <origin
+        xyz="0.0017248 -0.044629 -7.0095E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.54984" />
+      <inertia
+        ixx="0.00048192"
+        ixy="1.6917E-06"
+        ixz="4.1032E-07"
+        iyy="0.00027027"
+        iyz="-1.4557E-06"
+        izz="0.00051005" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/neck_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/neck_2.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="body_joint5"
+    type="revolute">
+    <origin
+      xyz="0.000667569374137766 0.0509956307062744 0.0389999999999999"
+      rpy="0 0 0" />
+    <parent
+      link="neck_1" />
+    <child
+      link="neck_2" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-0.523"
+      upper="0.436"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+  <link
+    name="neck_3">
+    <inertial>
+      <origin
+        xyz="-0.015942 0.00031089 0.062425"
+        rpy="0 0 0" />
+      <mass
+        value="0.77777" />
+      <inertia
+        ixx="0.00047782"
+        ixy="4.7515E-06"
+        ixz="1.3492E-05"
+        iyy="0.00057042"
+        iyz="1.3671E-07"
+        izz="0.00058704" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/neck_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.64706 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/neck_3.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="body_joint6"
+    type="revolute">
+    <origin
+      xyz="0.0333033385722358 -0.0534405056108477 0"
+      rpy="0 0 0" />
+    <parent
+      link="neck_2" />
+    <child
+      link="neck_3" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.436"
+      upper="0.436"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+  <link
+    name="arml_1">
+    <inertial>
+      <origin
+        xyz="0.0099309 0.060939 5.6004E-05"
+        rpy="0 0 0" />
+      <mass
+        value="1.024" />
+      <inertia
+        ixx="0.0008746"
+        ixy="1.6362E-05"
+        ixz="2.1313E-06"
+        iyy="0.00087167"
+        iyz="-1.1918E-06"
+        izz="0.00091121" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_1.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="l_arm_Joint1"
+    type="revolute">
+    <origin
+      xyz="0 0.17 0.31"
+      rpy="0 0 0" />
+    <parent
+      link="trunk_3" />
+    <child
+      link="arml_1" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="61"
+      velocity="4.18" />
+  </joint>
+  <link
+    name="arml_2">
+    <inertial>
+      <origin
+        xyz="-0.051142 8.3258E-10 -0.033006"
+        rpy="0 0 0" />
+      <mass
+        value="0.18957" />
+      <inertia
+        ixx="0.0001638"
+        ixy="-4.9236E-12"
+        ixz="-6.4552E-05"
+        iyy="0.00026288"
+        iyz="2.8209E-12"
+        izz="0.00022551" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_2.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="l_arm_Joint2"
+    type="revolute">
+    <origin
+      xyz="0.0564999999999998 0.067 0"
+      rpy="0 0 0" />
+    <parent
+      link="arml_1" />
+    <child
+      link="arml_2" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-3.66"
+      upper="0.523"
+      effort="49"
+      velocity="3.35" />
+  </joint>
+  <link
+    name="arml_3">
+    <inertial>
+      <origin
+        xyz="8.7776E-05 0.00055357 -0.10535"
+        rpy="0 0 0" />
+      <mass
+        value="1.5422" />
+      <inertia
+        ixx="0.0014739"
+        ixy="-1.7459E-06"
+        ixz="4.3387E-06"
+        iyy="0.0014411"
+        iyz="-3.7943E-05"
+        izz="0.0012219" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.64706 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 -0.05"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/arml_3.STL" /> -->
+        <box size="0.07 0.07 0.2" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint3"
+    type="revolute">
+    <origin
+      xyz="-0.0565000000000015 0 -0.0589999999999986"
+      rpy="0 0 0" />
+    <parent
+      link="arml_2" />
+    <child
+      link="arml_3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="49"
+      velocity="3.35" />
+  </joint>
+  <link
+    name="arml_4">
+    <inertial>
+      <origin
+        xyz="-0.0011182 -0.043422 -0.087427"
+        rpy="0 0 0" />
+      <mass
+        value="0.55564" />
+      <inertia
+        ixx="0.00043552"
+        ixy="1.5402E-07"
+        ixz="-3.0145E-06"
+        iyy="0.0003839"
+        iyz="-2.907E-05"
+        izz="0.00030884" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 -0.04 -0.15"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/arml_4.STL" /> -->
+        <box size="0.07 0.07 0.25" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint4"
+    type="revolute">
+    <origin
+      xyz="0 0.0427000000000003 -0.186"
+      rpy="0 0 0" />
+    <parent
+      link="arml_3" />
+    <child
+      link="arml_4" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-2.09"
+      upper="2.09"
+      effort="13.5"
+      velocity="5.13" />
+  </joint>
+  <link
+    name="arml_5">
+    <inertial>
+      <origin
+        xyz="0.00023663 0.0042338 -0.034415"
+        rpy="0 0 0" />
+      <mass
+        value="0.37125" />
+      <inertia
+        ixx="0.00022384"
+        ixy="2.5802E-06"
+        ixz="4.2481E-07"
+        iyy="0.00018669"
+        iyz="-8.2721E-07"
+        izz="0.00021991" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_5.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="l_arm_Joint5"
+    type="revolute">
+    <origin
+      xyz="0 -0.0426999999999999 -0.14"
+      rpy="0 0 0" />
+    <parent
+      link="arml_4" />
+    <child
+      link="arml_5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+  <link
+    name="arml_6">
+    <inertial>
+      <origin
+        xyz="0.0038013 -0.031505 -0.064859"
+        rpy="0 0 0" />
+      <mass
+        value="0.41324" />
+      <inertia
+        ixx="0.00020277"
+        ixy="-2.6061E-06"
+        ixz="-8.1868E-07"
+        iyy="0.00024508"
+        iyz="-9.3301E-06"
+        izz="0.00023234" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_6.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="l_arm_Joint6"
+    type="revolute">
+    <origin
+      xyz="0 0.0345000000000001 -0.0350000000000001"
+      rpy="0 0 0" />
+    <parent
+      link="arml_5" />
+    <child
+      link="arml_6" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-1.91"
+      upper="1.91"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+  <link
+    name="arml_7">
+    <inertial>
+      <origin
+        xyz="-0.013594 -2.6566E-06 -0.012543"
+        rpy="0 0 0" />
+      <mass
+        value="0.057895" />
+      <inertia
+        ixx="5.3128E-05"
+        ixy="-5.6271E-09"
+        ixz="-1.2911E-05"
+        iyy="4.7803E-05"
+        iyz="-1.1193E-08"
+        izz="2.7579E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 1.5708 3.1415926" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/arml_7.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="l_arm_Joint7"
+    type="revolute">
+    <origin
+      xyz="0.034499999999996 -0.0345000000000002 -0.0700000000000011"
+      rpy="0 0 0" />
+    <parent
+      link="arml_6" />
+    <child
+      link="arml_7" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-1.57"
+      upper="2.09"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+  <link
+    name="armr_1">
+    <inertial>
+      <origin
+        xyz="0.0099309 -0.060939 -5.6003E-05"
+        rpy="0 0 0" />
+      <mass
+        value="1.024" />
+      <inertia
+        ixx="0.0008746"
+        ixy="-1.6362E-05"
+        ixz="-2.1313E-06"
+        iyy="0.00087167"
+        iyz="-1.1918E-06"
+        izz="0.00091121" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_1.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="r_arm_Joint1"
+    type="revolute">
+    <origin
+      xyz="0 -0.17 0.31"
+      rpy="0 0 0" />
+    <parent
+      link="trunk_3" />
+    <child
+      link="armr_1" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="61"
+      velocity="4.18" />
+  </joint>
+  <link
+    name="armr_2">
+    <inertial>
+      <origin
+        xyz="-0.051142 8.3258E-10 -0.033006"
+        rpy="0 0 0" />
+      <mass
+        value="0.18957" />
+      <inertia
+        ixx="0.0001638"
+        ixy="-4.9236E-12"
+        ixz="-6.4552E-05"
+        iyy="0.00026288"
+        iyz="2.8209E-12"
+        izz="0.00022551" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_2.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="r_arm_Joint2"
+    type="revolute">
+    <origin
+      xyz="0.0565 -0.0669999999999999 0"
+      rpy="0 0 0" />
+    <parent
+      link="armr_1" />
+    <child
+      link="armr_2" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-3.66"
+      upper="0.523"
+      effort="49"
+      velocity="3.35" />
+  </joint>
+  <link
+    name="armr_3">
+    <inertial>
+      <origin
+        xyz="0.00012126 -0.00062727 -0.10535"
+        rpy="0 0 0" />
+      <mass
+        value="1.5422" />
+      <inertia
+        ixx="0.0014739"
+        ixy="-1.7459E-06"
+        ixz="6.6581E-06"
+        iyy="0.0014411"
+        iyz="3.368E-05"
+        izz="0.0012219" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.64706 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 -0.05"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/armr_3.STL" /> -->
+        <box size="0.07 0.07 0.2" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint3"
+    type="revolute">
+    <origin
+      xyz="-0.0564999999999994 0 -0.0590000000000004"
+      rpy="0 0 0" />
+    <parent
+      link="armr_2" />
+    <child
+      link="armr_3" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="49"
+      velocity="3.35" />
+  </joint>
+  <link
+    name="armr_4">
+    <inertial>
+      <origin
+        xyz="-0.0011182 0.0435 -0.087427"
+        rpy="0 0 0" />
+      <mass
+        value="0.55564" />
+      <inertia
+        ixx="0.00043552"
+        ixy="1.5402E-07"
+        ixz="-3.0144E-06"
+        iyy="0.0003839"
+        iyz="2.7527E-05"
+        izz="0.00030884" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0.04 -0.15"
+        rpy="0 0 0" />
+      <geometry>
+        <!-- <mesh
+          filename="package://arms_gen2/meshes/armr_4.STL" /> -->
+        <box size="0.07 0.07 0.25" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint4"
+    type="revolute">
+    <origin
+      xyz="0 -0.0427 -0.186"
+      rpy="0 0 0" />
+    <parent
+      link="armr_3" />
+    <child
+      link="armr_4" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-2.09"
+      upper="2.09"
+      effort="13.5"
+      velocity="5.13" />
+  </joint>
+  <link
+    name="armr_5">
+    <inertial>
+      <origin
+        xyz="-0.00023663 -0.0042338 -0.034415"
+        rpy="0 0 0" />
+      <mass
+        value="0.37125" />
+      <inertia
+        ixx="0.00022384"
+        ixy="2.5802E-06"
+        ixz="-4.2481E-07"
+        iyy="0.00018669"
+        iyz="8.2721E-07"
+        izz="0.00021991" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_5.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="r_arm_Joint5"
+    type="revolute">
+    <origin
+      xyz="0 0.0427 -0.14"
+      rpy="0 0 0" />
+    <parent
+      link="armr_4" />
+    <child
+      link="armr_5" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+  <link
+    name="armr_6">
+    <inertial>
+      <origin
+        xyz="0.0038013 0.031505 -0.0647"
+        rpy="0 0 0" />
+      <mass
+        value="0.41324" />
+      <inertia
+        ixx="0.00020277"
+        ixy="2.6061E-06"
+        ixz="7.7437E-07"
+        iyy="0.00024508"
+        iyz="8.4804E-06"
+        izz="0.00023234" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_6.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="r_arm_Joint6"
+    type="revolute">
+    <origin
+      xyz="0 -0.0344999999999999 -0.0349999999999999"
+      rpy="0 0 0" />
+    <parent
+      link="armr_5" />
+    <child
+      link="armr_6" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-1.91"
+      upper="1.91"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+  <link
+    name="armr_7">
+    <inertial>
+      <origin
+        xyz="-0.013594 -2.6566E-06 -0.012543"
+        rpy="0 0 0" />
+      <mass
+        value="0.057895" />
+      <inertia
+        ixx="5.3128E-05"
+        ixy="-5.6271E-09"
+        ixz="-1.2911E-05"
+        iyy="4.7803E-05"
+        iyz="-1.1193E-08"
+        izz="2.7579E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 1.5708 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <!-- <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/armr_7.STL" />
+      </geometry>
+    </collision> -->
+  </link>
+  <joint
+    name="r_arm_Joint7"
+    type="revolute">
+    <origin
+      xyz="0.0345000000000008 0.0345000000000001 -0.07"
+      rpy="0 0 0" />
+    <parent
+      link="armr_6" />
+    <child
+      link="armr_7" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-2.09"
+      upper="1.57"
+      effort="8.9"
+      velocity="6.17" />
+  </joint>
+
+  <link name="r_arm_Link7_tool" />
+  <joint
+    name="r_arm_Link7_to_r_arm_Link7_tool" type="fixed">
+    <origin xyz="-0.003 0.055 -0.18" rpy="0 0 0" />
+    <parent link="armr_7" />
+    <child link="r_arm_Link7_tool" />
+  </joint>
+
+  <link name="l_arm_Link7_tool" />
+  <joint
+    name="l_arm_Link7_to_l_arm_Link7_tool" type="fixed">
+    <origin xyz="-0.003 -0.055 -0.18" rpy="0 0 0" />
+    <parent
+      link="arml_7" />
+    <child
+      link="l_arm_Link7_tool" />
+  </joint>
+
+  <!-- 接触点 -->
+  <link name="right_foot_lf_link" />
+  <joint name="right_foot_lf_joint" type="fixed" dont_collapse="true">
+    <origin xyz="0.12 0.035 -0.08" rpy="0 0 0" />
+    <parent link="legr_6" />
+    <child link="right_foot_lf_link" />
+  </joint>
+
+  <link name="right_foot_rf_link" />
+  <joint name="right_foot_rf_joint" type="fixed" dont_collapse="true">
+    <origin xyz="0.12 -0.035 -0.08" rpy="0 0 0" />
+    <parent link="legr_6" />
+    <child link="right_foot_rf_link" />
+  </joint>
+
+  <link name="right_foot_lr_link" />
+  <joint name="right_foot_lr_joint" type="fixed" dont_collapse="true">
+    <origin xyz="-0.075 0.032 -0.08" rpy="0 0 0" />
+    <parent link="legr_6" />
+    <child link="right_foot_lr_link" />
+  </joint>
+
+  <link name="right_foot_rr_link" />
+  <joint name="right_foot_rr_joint" type="fixed" dont_collapse="true">
+    <origin xyz="-0.075 -0.032 -0.08" rpy="0 0 0" />
+    <parent link="legr_6" />
+    <child link="right_foot_rr_link" />
+  </joint>
+
+  <link name="left_foot_lf_link" />
+  <joint name="left_foot_lf_joint" type="fixed" dont_collapse="true">
+    <origin xyz="0.12 0.035 -0.08" rpy="0 0 0" />
+    <parent link="legl_6" />
+    <child link="left_foot_lf_link" />
+  </joint>
+
+  <link name="left_foot_rf_link" />
+  <joint name="left_foot_rf_joint" type="fixed" dont_collapse="true">
+    <origin xyz="0.12 -0.035 -0.08" rpy="0 0 0" />
+    <parent link="legl_6" />
+    <child link="left_foot_rf_link" />
+  </joint>
+
+  <link name="left_foot_lr_link" />
+  <joint name="left_foot_lr_joint" type="fixed" dont_collapse="true">
+    <origin xyz="-0.075 0.032 -0.08" rpy="0 0 0" />
+    <parent link="legl_6" />
+    <child link="left_foot_lr_link" />
+  </joint>
+
+  <link name="left_foot_rr_link" />
+  <joint name="left_foot_rr_joint" type="fixed" dont_collapse="true">
+    <origin xyz="-0.075 -0.032 -0.08" rpy="0 0 0" />
+    <parent link="legl_6" />
+    <child link="left_foot_rr_link" />
+  </joint>
+
+</robot>

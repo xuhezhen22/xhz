@@ -1,0 +1,10 @@
+<launch>
+  <node
+    name="hand_l_force"
+    pkg="robot_control"
+    type="hand_l_force" />
+  <node
+    name="hand_r_force"
+    pkg="robot_control"
+    type="hand_r_force" />
+</launch>

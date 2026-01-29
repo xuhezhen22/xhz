@@ -1,0 +1,1 @@
+Invoking command in '/home/robot_arm/build/robot_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot_arm/src/robot_control -DCMAKE_INSTALL_PREFIX=/home/robot_arm/install/robot_control

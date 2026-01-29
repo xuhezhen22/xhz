@@ -1,0 +1,39 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/robot_arm_v2/src/robot_control/include/**",
+        "/home/robot_arm_v2/src/arms_gen2_control/include/**",
+        "/home/robot_arm_v2/src/assembly_control/include/**",
+        "/home/HumanRobot/Hector_Software/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/human_robot_ws/src/Assem4/include/**",
+        "/home/human_robot_ws/src/arms_gen2_control/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/common_package/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/curves/curves/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/curves/curves_ros/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/sensors_driver/fdilink_ahrs/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/graph_rviz_plugin/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/hector_control/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/kindr_ros/kindr_ros/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/kindr_ros/kindr_rviz_plugins/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/kindr_ros/multi_dof_joint_trajectory_rviz_plugins/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/robot_controllers/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/unitree_ros/unitree_controller/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/unitree_ros/unitree_legged_control/include/**",
+        "/home/HumanRobot/Hector_Software/src/hector-ros-simulation/Hector_ROS_Simulation/xpp_msgs/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

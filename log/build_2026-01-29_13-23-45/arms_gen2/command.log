@@ -1,0 +1,2 @@
+Invoking command in '/home/robot_arm/build/arms_gen2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot_arm/src/arms_gen2 -DCMAKE_INSTALL_PREFIX=/home/robot_arm/install/arms_gen2
+Invoked command in '/home/robot_arm/build/arms_gen2' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot_arm/src/arms_gen2 -DCMAKE_INSTALL_PREFIX=/home/robot_arm/install/arms_gen2

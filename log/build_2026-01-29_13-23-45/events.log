@@ -1,0 +1,142 @@
+[0.000000] (-) TimerEvent: {}
+[0.001268] (arms_gen2) JobQueued: {'identifier': 'arms_gen2', 'dependencies': OrderedDict()}
+[0.001313] (robot_control) JobQueued: {'identifier': 'robot_control', 'dependencies': OrderedDict()}
+[0.001330] (arms_gen2) JobStarted: {'identifier': 'arms_gen2'}
+[0.005898] (robot_control) JobStarted: {'identifier': 'robot_control'}
+[0.008242] (arms_gen2) JobProgress: {'identifier': 'arms_gen2', 'progress': 'cmake'}
+[0.008698] (arms_gen2) Command: {'cmd': ['/usr/bin/cmake', '/home/robot_arm/src/arms_gen2', '-DCMAKE_INSTALL_PREFIX=/home/robot_arm/install/arms_gen2'], 'cwd': '/home/robot_arm/build/arms_gen2', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(base)'), ('HOSTNAME', 'xhz'), ('GIT_ASKPASS', '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/helpers/browser.sh'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('TERM_PROGRAM_VERSION', '1.108.2'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-9c798893-c935-4482-ac38-f9ced70e51db.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/var/run/dbus/system_bus_socket'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/home/robot_arm/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-391f8abb-e8dd-4592-92c8-fb4472583c75.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('TERM', 'xterm-256color'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/root/miniconda3/bin:/root/miniconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-391f8abb-e8dd-4592-92c8-fb4472583c75.sock","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('URDF_2W', '/home/robot_arm/src/arms_gen2/urdf/arms_2w.urdf'), ('XAUTHORITY', '/home/xhz/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-f3b0941546.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-391f8abb-e8dd-4592-92c8-fb4472583c75.sock'), ('AMENT_PREFIX_PATH', '/home/robot_arm/install/robot_control:/home/robot_arm/install/arms_gen2:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'base'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/robot_arm/build/arms_gen2'), ('LC_ALL', 'C.UTF-8'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robot_arm/install/robot_control:/home/robot_arm/install/arms_gen2:/opt/ros/humble')]), 'shell': False}
+[0.013554] (robot_control) JobProgress: {'identifier': 'robot_control', 'progress': 'cmake'}
+[0.014287] (robot_control) Command: {'cmd': ['/usr/bin/cmake', '/home/robot_arm/src/robot_control', '-DCMAKE_INSTALL_PREFIX=/home/robot_arm/install/robot_control'], 'cwd': '/home/robot_arm/build/robot_control', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(base)'), ('HOSTNAME', 'xhz'), ('GIT_ASKPASS', '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/helpers/browser.sh'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('TERM_PROGRAM_VERSION', '1.108.2'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-9c798893-c935-4482-ac38-f9ced70e51db.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/var/run/dbus/system_bus_socket'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/home/robot_arm/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-391f8abb-e8dd-4592-92c8-fb4472583c75.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('TERM', 'xterm-256color'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/root/miniconda3/bin:/root/miniconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-391f8abb-e8dd-4592-92c8-fb4472583c75.sock","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('URDF_2W', '/home/robot_arm/src/arms_gen2/urdf/arms_2w.urdf'), ('XAUTHORITY', '/home/xhz/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-f3b0941546.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-391f8abb-e8dd-4592-92c8-fb4472583c75.sock'), ('AMENT_PREFIX_PATH', '/home/robot_arm/install/robot_control:/home/robot_arm/install/arms_gen2:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'base'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/robot_arm/build/robot_control'), ('LC_ALL', 'C.UTF-8'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robot_arm/install/robot_control:/home/robot_arm/install/arms_gen2:/opt/ros/humble')]), 'shell': False}
+[0.064454] (robot_control) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.065852] (arms_gen2) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.100000] (-) TimerEvent: {}
+[0.110937] (robot_control) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.112154] (arms_gen2) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.114668] (robot_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.117272] (arms_gen2) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.171423] (arms_gen2) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.173387] (robot_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.176802] (arms_gen2) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.177100] (arms_gen2) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.177589] (arms_gen2) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.179094] (robot_control) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.179424] (robot_control) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.179537] (robot_control) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.179733] (arms_gen2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.181567] (robot_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.200133] (-) TimerEvent: {}
+[0.247616] (arms_gen2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.251093] (robot_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.251270] (arms_gen2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.251345] (arms_gen2) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.252592] (arms_gen2) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.253424] (arms_gen2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.256569] (robot_control) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.256738] (robot_control) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.256818] (robot_control) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.258246] (robot_control) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300829] (-) TimerEvent: {}
+[0.401587] (-) TimerEvent: {}
+[0.501927] (-) TimerEvent: {}
+[0.514345] (robot_control) StdoutLine: {'line': b'-- Found Python3: /root/miniconda3/bin/python3 (found version "3.12.8") found components: Interpreter \n'}
+[0.514523] (arms_gen2) StdoutLine: {'line': b'-- Found Python3: /root/miniconda3/bin/python3 (found version "3.12.8") found components: Interpreter \n'}
+[0.594467] (robot_control) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.602491] (-) TimerEvent: {}
+[0.610632] (arms_gen2) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[0.610773] (arms_gen2) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>\n'}
+[0.610820] (arms_gen2) StderrLine: {'line': b'    from catkin_pkg.package import parse_package_string\n'}
+[0.610860] (arms_gen2) StderrLine: {'line': b"ModuleNotFoundError: No module named 'catkin_pkg'\n"}
+[0.614987] (arms_gen2) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[0.615140] (arms_gen2) StderrLine: {'line': b'  execute_process(/root/miniconda3/bin/python3\n'}
+[0.615192] (arms_gen2) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[0.615237] (arms_gen2) StderrLine: {'line': b'  /home/robot_arm/src/arms_gen2/package.xml\n'}
+[0.615282] (arms_gen2) StderrLine: {'line': b'  /home/robot_arm/build/arms_gen2/ament_cmake_core/package.cmake) returned\n'}
+[0.615336] (arms_gen2) StderrLine: {'line': b'  error code 1\n'}
+[0.615379] (arms_gen2) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.615422] (arms_gen2) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[0.615465] (arms_gen2) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)\n'}
+[0.615509] (arms_gen2) StderrLine: {'line': b'  CMakeLists.txt:26 (ament_package)\n'}
+[0.615553] (arms_gen2) StderrLine: {'line': b'\n'}
+[0.615596] (arms_gen2) StderrLine: {'line': b'\x1b[0m\n'}
+[0.616284] (arms_gen2) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.616419] (arms_gen2) StdoutLine: {'line': b'See also "/home/robot_arm/build/arms_gen2/CMakeFiles/CMakeOutput.log".\n'}
+[0.622669] (robot_control) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.622834] (arms_gen2) CommandEnded: {'returncode': 1}
+[0.624885] (robot_control) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.630749] (robot_control) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.639734] (arms_gen2) JobEnded: {'identifier': 'arms_gen2', 'rc': 1}
+[0.640958] (robot_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.650538] (robot_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.677916] (robot_control) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.679143] (robot_control) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.702638] (-) TimerEvent: {}
+[0.743385] (robot_control) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.761074] (robot_control) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.785867] (robot_control) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.792557] (robot_control) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.803249] (-) TimerEvent: {}
+[0.854362] (robot_control) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.855190] (robot_control) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.903694] (-) TimerEvent: {}
+[0.917323] (robot_control) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.918944] (robot_control) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.952314] (robot_control) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[0.986286] (robot_control) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.997767] (robot_control) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[1.003755] (-) TimerEvent: {}
+[1.010572] (robot_control) StdoutLine: {'line': b'-- Found rosbag2: 0.15.15 (/opt/ros/humble/share/rosbag2/cmake)\n'}
+[1.014375] (robot_control) StdoutLine: {'line': b'-- coal FOUND. coal at /root/miniconda3/envs/coal/lib/libcoal.so\n'}
+[1.022046] (robot_control) StderrLine: {'line': b'\x1b[33mCMake Warning at /usr/share/cmake-3.22/Modules/FindBoost.cmake:1369 (message):\n'}
+[1.022181] (robot_control) StderrLine: {'line': b'  New Boost version may have incorrect or missing dependencies and imported\n'}
+[1.022227] (robot_control) StderrLine: {'line': b'  targets\n'}
+[1.022267] (robot_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.022313] (robot_control) StderrLine: {'line': b'  /usr/share/cmake-3.22/Modules/FindBoost.cmake:1492 (_Boost_COMPONENT_DEPENDENCIES)\n'}
+[1.022349] (robot_control) StderrLine: {'line': b'  /usr/share/cmake-3.22/Modules/FindBoost.cmake:2102 (_Boost_MISSING_DEPENDENCIES)\n'}
+[1.022385] (robot_control) StderrLine: {'line': b'  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)\n'}
+[1.022419] (robot_control) StderrLine: {'line': b'  /root/miniconda3/envs/coal/lib/cmake/coal/coalConfig.cmake:154 (find_dependency)\n'}
+[1.022451] (robot_control) StderrLine: {'line': b'  CMakeLists.txt:154 (find_package)\n'}
+[1.022483] (robot_control) StderrLine: {'line': b'\n'}
+[1.022517] (robot_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.022550] (robot_control) StderrLine: {'line': b'\x1b[33mCMake Warning at /usr/share/cmake-3.22/Modules/FindBoost.cmake:1369 (message):\n'}
+[1.022584] (robot_control) StderrLine: {'line': b'  New Boost version may have incorrect or missing dependencies and imported\n'}
+[1.022615] (robot_control) StderrLine: {'line': b'  targets\n'}
+[1.022647] (robot_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.022677] (robot_control) StderrLine: {'line': b'  /usr/share/cmake-3.22/Modules/FindBoost.cmake:1492 (_Boost_COMPONENT_DEPENDENCIES)\n'}
+[1.022706] (robot_control) StderrLine: {'line': b'  /usr/share/cmake-3.22/Modules/FindBoost.cmake:2102 (_Boost_MISSING_DEPENDENCIES)\n'}
+[1.022737] (robot_control) StderrLine: {'line': b'  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)\n'}
+[1.022767] (robot_control) StderrLine: {'line': b'  /root/miniconda3/envs/coal/lib/cmake/coal/coalConfig.cmake:154 (find_dependency)\n'}
+[1.022796] (robot_control) StderrLine: {'line': b'  CMakeLists.txt:154 (find_package)\n'}
+[1.022825] (robot_control) StderrLine: {'line': b'\n'}
+[1.022850] (robot_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.023436] (robot_control) StdoutLine: {'line': b'-- Found Boost: /root/miniconda3/envs/coal/include (found version "1.88.0") found components: serialization filesystem \n'}
+[1.103884] (-) TimerEvent: {}
+[1.204179] (-) TimerEvent: {}
+[1.244417] (robot_control) StdoutLine: {'line': b'-- Default C++ standard: 201703\n'}
+[1.248322] (robot_control) StdoutLine: {'line': b'-- Minimal C++ standard upgraded to 14\n'}
+[1.248451] (robot_control) StdoutLine: {'line': b'-- C++ standard sufficient: Minimal required 14, currently defined: 17\n'}
+[1.251665] (robot_control) StdoutLine: {'line': b'-- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)\n'}
+[1.255596] (robot_control) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.257518] (robot_control) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.257662] (robot_control) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.262328] (robot_control) StdoutLine: {'line': b'-- Found ompl: /usr/include/ompl-1.5;/usr/include;/usr/include/eigen3  \n'}
+[1.288911] (robot_control) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.289124] (robot_control) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>\n'}
+[1.289195] (robot_control) StderrLine: {'line': b'    from catkin_pkg.package import parse_package_string\n'}
+[1.289252] (robot_control) StderrLine: {'line': b"ModuleNotFoundError: No module named 'catkin_pkg'\n"}
+[1.291817] (robot_control) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[1.291991] (robot_control) StderrLine: {'line': b'  execute_process(/root/miniconda3/bin/python3\n'}
+[1.292057] (robot_control) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[1.292114] (robot_control) StderrLine: {'line': b'  /home/robot_arm/src/robot_control/package.xml\n'}
+[1.292166] (robot_control) StderrLine: {'line': b'  /home/robot_arm/build/robot_control/ament_cmake_core/package.cmake)\n'}
+[1.292216] (robot_control) StderrLine: {'line': b'  returned error code 1\n'}
+[1.292263] (robot_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.292322] (robot_control) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[1.292362] (robot_control) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)\n'}
+[1.292394] (robot_control) StderrLine: {'line': b'  CMakeLists.txt:298 (ament_package)\n'}
+[1.292425] (robot_control) StderrLine: {'line': b'\n'}
+[1.292460] (robot_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.292496] (robot_control) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.292541] (robot_control) StdoutLine: {'line': b'See also "/home/robot_arm/build/robot_control/CMakeFiles/CMakeOutput.log".\n'}
+[1.302322] (robot_control) JobEnded: {'identifier': 'robot_control', 'rc': 'SIGINT'}
+[1.304238] (-) TimerEvent: {}
+[1.313665] (-) EventReactorShutdown: {}

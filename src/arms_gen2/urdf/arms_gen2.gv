@@ -1,0 +1,53 @@
+digraph G {
+node [shape=box];
+"base_footprint" [label="base_footprint"];
+"base_link" [label="base_link"];
+"l_arm_Link1" [label="l_arm_Link1"];
+"l_arm_Link2" [label="l_arm_Link2"];
+"l_arm_Link3" [label="l_arm_Link3"];
+"l_arm_Link4" [label="l_arm_Link4"];
+"l_arm_Link5" [label="l_arm_Link5"];
+"l_arm_Link6" [label="l_arm_Link6"];
+"l_arm_Link7" [label="l_arm_Link7"];
+"r_arm_Link1" [label="r_arm_Link1"];
+"r_arm_Link2" [label="r_arm_Link2"];
+"r_arm_Link3" [label="r_arm_Link3"];
+"r_arm_Link4" [label="r_arm_Link4"];
+"r_arm_Link5" [label="r_arm_Link5"];
+"r_arm_Link6" [label="r_arm_Link6"];
+"r_arm_Link7" [label="r_arm_Link7"];
+"r_arm_Link7_tool" [label="r_arm_Link7_tool"];
+node [shape=ellipse, color=blue, fontcolor=blue];
+"base_footprint" -> "base_link2base_footprint" [label="xyz: 0 0 0 \nrpy: 1.5708 -0 0"]
+"base_link2base_footprint" -> "base_link"
+"base_link" -> "l_arm_Joint1" [label="xyz: 0 0 -0.2066 \nrpy: 0 -0 0"]
+"l_arm_Joint1" -> "l_arm_Link1"
+"l_arm_Link1" -> "l_arm_Joint2" [label="xyz: 0.0416 0 -0.047 \nrpy: 1.5708 -0 -1.5708"]
+"l_arm_Joint2" -> "l_arm_Link2"
+"l_arm_Link2" -> "l_arm_Joint3" [label="xyz: 0.049 0 0.041 \nrpy: -1.5708 -0 1.5708"]
+"l_arm_Joint3" -> "l_arm_Link3"
+"l_arm_Link3" -> "l_arm_Joint4" [label="xyz: -0.041 0 -0.1996 \nrpy: 1.5708 -0 1.5708"]
+"l_arm_Joint4" -> "l_arm_Link4"
+"l_arm_Link4" -> "l_arm_Joint5" [label="xyz: 0 -0.1395 0.041 \nrpy: -1.5708 0 0"]
+"l_arm_Joint5" -> "l_arm_Link5"
+"l_arm_Link5" -> "l_arm_Joint6" [label="xyz: 0 0.0295 -0.035 \nrpy: 1.5708 -0 0"]
+"l_arm_Joint6" -> "l_arm_Link6"
+"l_arm_Link6" -> "l_arm_Joint7" [label="xyz: 0.0295 -0.07 0.0295 \nrpy: 1.5708 -0 -1.5708"]
+"l_arm_Joint7" -> "l_arm_Link7"
+"base_link" -> "r_arm_Joint1" [label="xyz: 0 0 0.2016 \nrpy: 0 -0 0"]
+"r_arm_Joint1" -> "r_arm_Link1"
+"r_arm_Link1" -> "r_arm_Joint2" [label="xyz: 0.0356 0 0.052 \nrpy: -1.5708 -0 -1.5708"]
+"r_arm_Joint2" -> "r_arm_Link2"
+"r_arm_Link2" -> "r_arm_Joint3" [label="xyz: 0.049 0 -0.035 \nrpy: 1.5708 -0 1.5708"]
+"r_arm_Joint3" -> "r_arm_Link3"
+"r_arm_Link3" -> "r_arm_Joint4" [label="xyz: -0.041 0 0.1996 \nrpy: -1.5708 -0 1.5708"]
+"r_arm_Joint4" -> "r_arm_Link4"
+"r_arm_Link4" -> "r_arm_Joint5" [label="xyz: 0 -0.1395 -0.041 \nrpy: 1.5708 -0 0"]
+"r_arm_Joint5" -> "r_arm_Link5"
+"r_arm_Link5" -> "r_arm_Joint6" [label="xyz: 0 0.0295 0.035 \nrpy: -1.5708 0 0"]
+"r_arm_Joint6" -> "r_arm_Link6"
+"r_arm_Link6" -> "r_arm_Joint7" [label="xyz: 0.0295 -0.07 -0.0295 \nrpy: -1.5708 -0 -1.5708"]
+"r_arm_Joint7" -> "r_arm_Link7"
+"r_arm_Link7" -> "r_arm_Link7r_arm_Link7_tool" [label="xyz: 0.14 0 0 \nrpy: 0 -0 0"]
+"r_arm_Link7r_arm_Link7_tool" -> "r_arm_Link7_tool"
+}

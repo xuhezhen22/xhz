@@ -1,0 +1,1066 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="arms_gen0166">
+
+ <link name="world" />
+  <joint name="world_to_base_footprint" type="fixed">
+        <parent link="world" />
+        <child link="base_footprint"/>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="base_footprint">
+        <visual>
+            <geometry>
+                <sphere radius="0.001" />
+            </geometry>
+        </visual>
+  </link>
+
+  <link name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0004654 0.0050109 0.10793"
+        rpy="0 0 0" />
+      <mass
+        value="54.374" />
+      <inertia
+        ixx="0.60171"
+        ixy="0.0012944"
+        ixz="-0.065046"
+        iyy="0.87813"
+        iyz="-0.0021957"
+        izz="1.2522" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="base_link2base_footprint" type="fixed">
+        <parent link="base_footprint" />
+        <child link="base_link"/>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+
+
+  <link
+    name="body-1-link">
+    <inertial>
+      <origin
+        xyz="0.21671 -0.1251 0.065327"
+        rpy="0 0 0" />
+      <mass
+        value="6.7773" />
+      <inertia
+        ixx="0.098124"
+        ixy="0.13767"
+        ixz="3.2942E-05"
+        iyy="0.25595"
+        iyz="-1.6631E-05"
+        izz="0.35017" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/body-1-link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/body-1-link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="body_joint1"
+    type="continuous">
+    <origin
+      xyz="-0.1908 0 0.2523"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="body-1-link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="body-2-link">
+    <inertial>
+      <origin
+        xyz="-0.066102710948376 -0.183715732038067 0.014284382333125"
+        rpy="0 0 0" />
+      <mass
+        value="14.0120377090084" />
+      <inertia
+        ixx="0.123875870283062"
+        ixy="-0.0343986855682138"
+        ixz="4.19589755035691E-05"
+        iyy="0.0417352116488438"
+        iyz="0.000136989425927135"
+        izz="0.143226764836343" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/body-2-link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/body-2-link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="body_joint2"
+   type="continuous">
+    <origin
+      xyz="0.43301 -0.25 0"
+      rpy="0 0 0" />
+    <parent
+      link="body-1-link" />
+    <child
+      link="body-2-link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="body-3-link">
+    <inertial>
+      <origin
+        xyz="-0.10783851751572 -0.0818192456301433 0.0148929934488352"
+        rpy="0 0 0" />
+      <mass
+        value="3.62342025459038" />
+      <inertia
+        ixx="0.0117907945748983"
+        ixy="-0.00374126400851489"
+        ixz="-0.00372939201579175"
+        iyy="0.0209631357174639"
+        iyz="-0.00135368633562574"
+        izz="0.0184724358604482" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/body-3-link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/body-3-link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="body_joint3"
+   type="continuous">
+    <origin
+      xyz="-0.17101 -0.46985 0"
+      rpy="0 0 0" />
+    <parent
+      link="body-2-link" />
+    <child
+      link="body-3-link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="body-4-link">
+    <inertial>
+      <origin
+        xyz="0.00087721902258954 0.000164363273204318 0.224433612915949"
+        rpy="0 0 0" />
+      <mass
+        value="5.97964095080449" />
+      <inertia
+        ixx="0.0296998712467145"
+        ixy="-1.12180193762336E-05"
+        ixz="-0.000307537832953661"
+        iyy="0.0113825618812539"
+        iyz="-8.58782755956637E-06"
+        izz="0.0266006347953743" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/body-4-link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/body-4-link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="body_joint4"
+   type="continuous">
+    <origin
+      xyz="-0.144 -0.2065 0"
+      rpy="1.5708 0 0" />
+    <parent
+      link="body-3-link" />
+    <child
+      link="body-4-link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AR1">
+    <inertial>
+      <origin
+        xyz="0.0087665 9.7047E-05 0.072749"
+        rpy="0 0 0" />
+      <mass
+        value="1.005" />
+      <inertia
+        ixx="0.00087554"
+        ixy="5.4948E-06"
+        ixz="1.976E-05"
+        iyy="0.00093486"
+        iyz="-9.7246E-07"
+        izz="0.0008842" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint1"
+   type="continuous">
+    <origin
+      xyz="0 -0.25 0.198"
+      rpy="1.5708 0 0" />
+    <parent
+      link="body-4-link" />
+    <child
+      link="AR1" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AR2">
+    <inertial>
+      <origin
+        xyz="0.033006 8.3258E-10 0.0053584"
+        rpy="0 0 0" />
+      <mass
+        value="0.18957" />
+      <inertia
+        ixx="0.00022551"
+        ixy="-2.8209E-12"
+        ixz="6.4552E-05"
+        iyy="0.00026288"
+        iyz="-4.9236E-12"
+        izz="0.0001638" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint2"
+   type="continuous">
+    <origin
+      xyz="0 0 0.0775"
+      rpy="-1.5708 0 -1.5708" />
+    <parent
+      link="AR1" />
+    <child
+      link="AR2" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AR3">
+    <inertial>
+      <origin
+        xyz="-0.003305 4.0226E-05 0.17183"
+        rpy="0 0 0" />
+      <mass
+        value="2.3994" />
+      <inertia
+        ixx="0.0031624"
+        ixy="-3.9426E-06"
+        ixz="-2.9335E-05"
+        iyy="0.0032017"
+        iyz="-4.5671E-06"
+        izz="0.0016881" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.64706 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint3"
+    type="continuous">
+    <origin
+      xyz="0.0824999999999987 0 0"
+      rpy="1.5707963267949 0 1.5707963267949" />
+    <parent
+      link="AR2" />
+    <child
+      link="AR3" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AR4">
+    <inertial>
+      <origin
+        xyz="-0.0013239 -0.18265 -0.00029842"
+        rpy="0 0 0" />
+      <mass
+        value="1.2226" />
+      <inertia
+        ixx="0.0012165"
+        ixy="-1.0189E-06"
+        ixz="3.6171E-07"
+        iyy="0.0005249"
+        iyz="-2.6801E-05"
+        izz="0.001148" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint4"
+    type="continuous">
+    <origin
+      xyz="0 0 0.267500000000002"
+      rpy="-1.5707963267949 0 1.5707963267949" />
+    <parent
+      link="AR3" />
+    <child
+      link="AR4" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AR5">
+    <inertial>
+      <origin
+        xyz="-1.8542E-05 0.0019167 0.037716"
+        rpy="0 0 0" />
+      <mass
+        value="0.96978" />
+      <inertia
+        ixx="0.00045094"
+        ixy="-5.4148E-07"
+        ixz="-5.1033E-07"
+        iyy="0.00035823"
+        iyz="-3.5161E-07"
+        izz="0.00044716" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint5"
+    type="continuous">
+    <origin
+      xyz="0 -0.241999999999998 0"
+      rpy="1.5707963267949 0 0" />
+    <parent
+      link="AR4" />
+    <child
+      link="AR5" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AR6">
+    <inertial>
+      <origin
+        xyz="0.0018362 -0.067876 0.0013188"
+        rpy="0 0 0" />
+      <mass
+        value="1.0118" />
+      <inertia
+        ixx="0.00037419"
+        ixy="-6.6914E-07"
+        ixz="-1.3834E-07"
+        iyy="0.00045885"
+        iyz="-9.097E-06"
+        izz="0.0004728" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint6"
+    type="continuous">
+    <origin
+      xyz="0 0 0.0380000000000018"
+      rpy="-1.5707963267949 0 0" />
+    <parent
+      link="AR5" />
+    <child
+      link="AR6" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AR7">
+    <inertial>
+      <origin
+        xyz="0.012543 -2.6517E-06 0.020906"
+        rpy="0 0 0" />
+      <mass
+        value="0.057895" />
+      <inertia
+        ixx="2.7579E-05"
+        ixy="1.1191E-08"
+        ixz="1.2911E-05"
+        iyy="4.7803E-05"
+        iyz="-5.6255E-09"
+        izz="5.3128E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AR7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="r_arm_Joint7"
+    type="continuous">
+    <origin
+      xyz="0 -0.0699999999999974 0"
+      rpy="-1.5707963267949 0 -1.57079632679489" />
+    <parent
+      link="AR6" />
+    <child
+      link="AR7" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AL1">
+    <inertial>
+      <origin
+        xyz="0.0087665 -9.7047E-05 -0.072749"
+        rpy="0 0 0" />
+      <mass
+        value="1.005" />
+      <inertia
+        ixx="0.00087554"
+        ixy="-5.4948E-06"
+        ixz="-1.976E-05"
+        iyy="0.00093486"
+        iyz="-9.7247E-07"
+        izz="0.0008842" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint1"
+    type="continuous">
+    <origin
+      xyz="0 0.25 0.198"
+      rpy="1.5708 0 0" />
+    <parent
+      link="body-4-link" />
+    <child
+      link="AL1" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  
+  <link
+    name="AL2">
+    <inertial>
+      <origin
+        xyz="0.033006 -8.3258E-10 -0.0053584"
+        rpy="0 0 0" />
+      <mass
+        value="0.18957" />
+      <inertia
+        ixx="0.00022551"
+        ixy="2.8209E-12"
+        ixz="-6.4552E-05"
+        iyy="0.00026288"
+        iyz="-4.9236E-12"
+        izz="0.0001638" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint2"
+    type="continuous">
+    <origin
+      xyz="0 0 -0.0775"
+      rpy="1.5707963267949 0 -1.5707963267949" />
+    <parent
+      link="AL1" />
+    <child
+      link="AL2" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AL3">
+    <inertial>
+      <origin
+        xyz="-0.003305 -4.0699E-05 -0.17183"
+        rpy="0 0 0" />
+      <mass
+        value="2.3994" />
+      <inertia
+        ixx="0.0031624"
+        ixy="3.9426E-06"
+        ixz="2.9336E-05"
+        iyy="0.0032017"
+        iyz="-4.4384E-06"
+        izz="0.0016881" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.64706 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint3"
+    type="continuous">
+    <origin
+      xyz="0.0825000000000011 0 0"
+      rpy="-1.5707963267949 0 1.5707963267949" />
+    <parent
+      link="AL2" />
+    <child
+      link="AL3" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AL4">
+    <inertial>
+      <origin
+        xyz="-0.0013239 -0.18265 0.00026359"
+        rpy="0 0 0" />
+      <mass
+        value="1.2226" />
+      <inertia
+        ixx="0.0012165"
+        ixy="-1.019E-06"
+        ixz="3.6171E-07"
+        iyy="0.0005249"
+        iyz="2.8032E-05"
+        izz="0.001148" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint4"
+    type="continuous">
+    <origin
+      xyz="0 0 -0.2675"
+      rpy="1.5707963267949 0 1.5707963267949" />
+    <parent
+      link="AL3" />
+    <child
+      link="AL4" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AL5">
+    <inertial>
+      <origin
+        xyz="1.8542E-05 0.0019167 -0.037716"
+        rpy="0 0 0" />
+      <mass
+        value="0.96978" />
+      <inertia
+        ixx="0.00045094"
+        ixy="5.4148E-07"
+        ixz="-5.1033E-07"
+        iyy="0.00035823"
+        iyz="3.5161E-07"
+        izz="0.00044716" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint5"
+    type="continuous">
+    <origin
+      xyz="0 -0.242 0"
+      rpy="-1.5707963267949 0 0" />
+    <parent
+      link="AL4" />
+    <child
+      link="AL5" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AL6">
+    <inertial>
+      <origin
+        xyz="0.0018362 -0.067832 -0.0013187"
+        rpy="0 0 0" />
+      <mass
+        value="1.0118" />
+      <inertia
+        ixx="0.00037419"
+        ixy="6.3182E-07"
+        ixz="1.3836E-07"
+        iyy="0.00045885"
+        iyz="8.7368E-06"
+        izz="0.0004728" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint6"
+    type="continuous">
+    <origin
+      xyz="0 0 -0.0379999999999998"
+      rpy="1.5707963267949 0 0" />
+    <parent
+      link="AL5" />
+    <child
+      link="AL6" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+
+  <link
+    name="AL7">
+    <inertial>
+      <origin
+        xyz="0.012543 2.6563E-06 -0.020906"
+        rpy="0 0 0" />
+      <mass
+        value="0.057895" />
+      <inertia
+        ixx="2.7579E-05"
+        ixy="-1.1193E-08"
+        ixz="-1.2911E-05"
+        iyy="4.7803E-05"
+        iyz="-5.6271E-09"
+        izz="5.3128E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://arms_gen2/meshes/AL7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="l_arm_Joint7"
+    type="continuous">
+    <origin
+      xyz="0 -0.0699999999999993 0"
+      rpy="1.5707963267949 0 -1.5707963267949" />
+    <parent
+      link="AL6" />
+    <child
+      link="AL7" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  
+  
+  <link name="r_arm_Link7_tool" />
+  <joint
+    name="r_arm_Link7_to_r_arm_Link7_tool" type="fixed">
+    <origin xyz="0.055 0 -0.0" rpy="3.14 -1.57 0" />
+    <parent link="AR7" />
+    <child link="r_arm_Link7_tool" />
+
+  </joint>
+
+  <link name="l_arm_Link7_tool" />
+  <joint
+    name="l_arm_Link7_to_l_arm_Link7_tool"
+    type="fixed">
+    <origin xyz="0.055 0 0.0" rpy="3.14 1.57 3.14" />
+    <parent
+      link="AL7" />
+    <child
+      link="l_arm_Link7_tool" />
+  </joint>
+  
+</robot>

@@ -1,0 +1,115 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 50  # Hz
+
+    # Joint State Broadcaster
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    # Right Arm Controllers
+    jnt1_r_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt2_r_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt3_r_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt4_r_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt5_r_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt6_r_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt7_r_controller:
+      type: effort_controllers/JointEffortController
+
+    # Left Arm Controllers
+    jnt1_l_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt2_l_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt3_l_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt4_l_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt5_l_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt6_l_controller:
+      type: effort_controllers/JointEffortController
+
+    jnt7_l_controller:
+      type: effort_controllers/JointEffortController
+
+
+# Joint State Broadcaster Configuration
+joint_state_broadcaster:
+  ros__parameters:
+    publish_rate: 50.0
+
+# Right Arm Joint Controllers
+jnt1_r_controller:
+  ros__parameters:
+    joint: r_arm_Joint1
+
+jnt2_r_controller:
+  ros__parameters:
+    joint: r_arm_Joint2
+
+jnt3_r_controller:
+  ros__parameters:
+    joint: r_arm_Joint3
+
+jnt4_r_controller:
+  ros__parameters:
+    joint: r_arm_Joint4
+
+jnt5_r_controller:
+  ros__parameters:
+    joint: r_arm_Joint5
+
+jnt6_r_controller:
+  ros__parameters:
+    joint: r_arm_Joint6
+
+jnt7_r_controller:
+  ros__parameters:
+    joint: r_arm_Joint7
+
+# Left Arm Joint Controllers
+jnt1_l_controller:
+  ros__parameters:
+    joint: l_arm_Joint1
+
+jnt2_l_controller:
+  ros__parameters:
+    joint: l_arm_Joint2
+
+jnt3_l_controller:
+  ros__parameters:
+    joint: l_arm_Joint3
+
+jnt4_l_controller:
+  ros__parameters:
+    joint: l_arm_Joint4
+
+jnt5_l_controller:
+  ros__parameters:
+    joint: l_arm_Joint5
+
+jnt6_l_controller:
+  ros__parameters:
+    joint: l_arm_Joint6
+
+jnt7_l_controller:
+  ros__parameters:
+    joint: l_arm_Joint7
